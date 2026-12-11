@@ -52,7 +52,7 @@ pyspark-ecommerce-analytics-pipeline/
 
 ## Quick Start
 
-### Prerequisites
+## Prerequisites
 
 | Tool       | Minimum Version | Install |
 |------------|-----------------|---------|
